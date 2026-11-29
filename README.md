@@ -497,10 +497,12 @@ Zet de antwoorden in je Readme.</li>
 
 <h3> Digitale garden </h3>
 
-<img src="readme-images/fluide.png" alt="screenshot van code fluide" width="400">
+<h3> 1. </h3>
+ <img src="readme-images/fluide.png" alt="screenshot van code fluide" width="400">
 <p> Ik ben begonnen met het fluide te maken door media te gebruiken bij de header en header p.</p>
 <p> De sterren gaan automatisch goed mee dus ik weet niet zo goed of ik het daar alsnog bij moet doen of niet. </p>
 
+<h3> 2. </h3>
 <img src="readme-images/header0.png" alt="header verandering foto" width="250">
 <img src="readme-images/header.png" alt="header verandering foto" width="250">
 <p> Ik stoorde mij aan de linkjes die eerst onder de titel stonden. Dus ik heb in HTML de linkjes naar boven geplaatst. <p>
@@ -508,3 +510,10 @@ Zet de antwoorden in je Readme.</li>
 <p> Daarna heb ik door middel van display:flex naast elkaar gezet. Ik wou de positie veranderen door de padding aan te passen maar na terug kijken van aantekeningen is het gelukt door de margin aan te passen. </p>
 <img src="readme-images/header1.png" alt="header verandering foto" width="250">
 <p> Zo ben ik uiteindelijk hierop gekomen. <p>
+
+<h3> 3. </h3>
+<img src="readme-images/hoverster0.png" alt="hover ster afbeelding" width="400">
+<p> Ik heb een hover toegevoegd aan de ster door de hele ster aan te spreken in css en transform(scale) te gebruiken. Dit heb ik geleerd door de lessen en practicums. </p>
+
+<img src="readme-images/hoverster1.png" alt="hover ster afbeelding" width="500">
+<p> Nadat het was gelukt wou ik uitproberen of ik ook de kleur zou kunnen veranderen. Ik had het eerst zelf geprobeerd maar het werkte niet dus heb uiteindelijk aan AI gevraagd hoe je dit kan doen. Het is dus uiteindelijk gelukt door er een filter overheen te doen bij de hover. </p>
