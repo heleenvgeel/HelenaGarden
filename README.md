@@ -494,3 +494,8 @@ Zet de antwoorden in je Readme.</li>
 <h3> Checkout 27/11/2026 </h3>
 
 <p> - Ik ga dit weekend verder werken aan de digitale garden. Zoals interactie toevoegen met hovers, beter fluide maken, experimenteren met kleur en vormen en misschien ook iets met het lint te proberen. </p>
+
+<h3> Digitale garden </h3>
+
+<img src="readme-images/fluide.png" alt="screenshot van code fluide" width="400">
+<p> Ik ben begonnen met het fluide te maken door media te gebruiken bij de header en header p.</p>

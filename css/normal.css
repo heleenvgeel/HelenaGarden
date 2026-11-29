@@ -35,19 +35,20 @@ main {
 }
 
 img {
-  max-width: 100%;
+  max-width: 65%;
   background-image: radial-gradient(var(--wit) 3%, transparent 45%);
 }
 
 header {
   font-family: Christmasletters;
   text-align: center;
-  font-size: 3em;
+  font-size: 4em;
   padding-top: 1em;
 }
 
 p {
   color: #e88e45;
+  font-size: 2em;
 }
 
 header p {
@@ -64,6 +65,10 @@ header p {
 
   p header {
     font-size: 0.2em;
+  }
+
+  p {
+    font-size: 1em;
   }
 }
 
