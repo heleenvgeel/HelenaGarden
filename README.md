@@ -499,3 +499,12 @@ Zet de antwoorden in je Readme.</li>
 
 <img src="readme-images/fluide.png" alt="screenshot van code fluide" width="400">
 <p> Ik ben begonnen met het fluide te maken door media te gebruiken bij de header en header p.</p>
+<p> De sterren gaan automatisch goed mee dus ik weet niet zo goed of ik het daar alsnog bij moet doen of niet. </p>
+
+<img src="readme-images/header0.png" alt="header verandering foto" width="250">
+<img src="readme-images/header.png" alt="header verandering foto" width="250">
+<p> Ik stoorde mij aan de linkjes die eerst onder de titel stonden. Dus ik heb in HTML de linkjes naar boven geplaatst. <p>
+
+<p> Daarna heb ik door middel van display:flex naast elkaar gezet. Ik wou de positie veranderen door de padding aan te passen maar na terug kijken van aantekeningen is het gelukt door de margin aan te passen. </p>
+<img src="readme-images/header1.png" alt="header verandering foto" width="250">
+<p> Zo ben ik uiteindelijk hierop gekomen. <p>

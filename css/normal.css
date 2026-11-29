@@ -37,6 +37,14 @@ main {
 img {
   max-width: 70%;
   background-image: radial-gradient(var(--wit) 3%, transparent 45%);
+  transition:
+    transform 1.3s ease,
+    filter 1.3s ease;
+}
+
+img:hover {
+  transform: scale(1.9);
+  filter: sepia(100%) saturate(300%);
 }
 
 header {
@@ -74,7 +82,6 @@ header p {
 
 nav a {
   color: chocolate;
-  font-size: 1em;
   font-family: Helenaletter;
   justify-content: flex-start;
 }
@@ -91,10 +98,10 @@ footer {
 ul {
   list-style-type: none;
   text-align: left;
-  font-size: 0.5em;
+  font-size: 0.3em;
   padding: 0;
   margin-top: 1em;
-  margin-left: 2em;
+  margin-left: 1em;
   display: flex;
   gap: 1em;
 }
