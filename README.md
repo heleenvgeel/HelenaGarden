@@ -539,3 +539,12 @@ Zet de antwoorden in je Readme.</li>
 <ul> 3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop. </ul>
 <p> Voorheen accepteerde ik altijd alle cookies, omdat ik zo snel mogelijk verder wilde op de website. Ik besefte eigenlijk nooit waar ik toestemming voor gaf en wat er met mijn gegevens gebeurde. Sinds kort weiger ik altijd de onnodige cookies, omdat ik bewuster ben geworden van mijn online privacy. 
 Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites je proberen te sturen richting het accepteren van cookies. </p>
+
+<h2> Practicum: Formulieren (01/12/2026) </h2>
+<h3> Stap 1: De HTML </h3>
+<img src="readme-images/formulier1.png" alt="screenshot van de code van een formulier in html" width="400">
+<p> Ik heb geleerd wat de structuur van een formulier is en hoe je die gebruikt. (Zoals fieldset/ legend/ label/ input) en hoe je een checkbox maakt. </p>
+
+<h3> Stap 2: Formulieren vormgeven </h3>
+
+<h3> Stap 3: de states van een formulier </h3>
