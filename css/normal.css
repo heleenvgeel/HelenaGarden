@@ -22,6 +22,11 @@ html {
   --whitespace: 1rem;
 
   font-family: system-ui;
+
+  --bg-invalid: lightpink;
+  --bg-valid: rgb(133, 199, 0);
+  --highlight-valid: green;
+  --highlight-invalid: deeppink;
 }
 
 *,
@@ -199,4 +204,40 @@ legend {
   padding: 0.5em 1em 0.5em;
   font-weight: bold;
   border: solid white;
+}
+
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 0.2em solid #ff1111;
+  outline-offset: 0.2em;
+}
+
+input:hover,
+textarea:hover,
+button:hover {
+  background-color: #3e7c46;
+  outline: 0.1em solid white;
+}
+
+input:valid,
+textarea:valid {
+  border: 1px solid var(--highlight-valid);
+}
+
+input:valid:focus,
+textarea:valid:focus {
+  outline: 0.2em solid var(--highlight-valid);
+}
+
+fieldset:valid {
+  background: var(--bg-valid);
+}
+
+button {
+  background-color: #e88e45;
+  border-radius: 5px;
+  border-color: beige;
+  font-family: inherit;
+  padding: 0.5em 1em;
 }

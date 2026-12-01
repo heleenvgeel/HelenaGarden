@@ -550,3 +550,6 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <p> Ik snap hoe je aanpassingen maakt om het formulier mooier te maken in css. Ik vind het alleen nog moeilijk om bepaalde elementen aan te spreken en wat ik daarvoor moet gebruiken wat vaker terug is gekomen en padding en margin onderscheiden gaat nog wel eens fout. </p>
 
 <h3> Stap 3: de states van een formulier </h3>
+<img src="readme-images/formulier3.png" alt="screenshot van de code van een formulier in css" width="400">
+
+<h2> Woensdag 02/11/2026 </h2>
