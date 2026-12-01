@@ -519,3 +519,11 @@ Zet de antwoorden in je Readme.</li>
 <p> Nadat het was gelukt wou ik uitproberen of ik ook de kleur zou kunnen veranderen. Ik had het eerst zelf geprobeerd maar het werkte niet dus heb uiteindelijk aan AI gevraagd hoe je dit kan doen. Het is dus uiteindelijk gelukt door er een filter overheen te doen bij de hover. </p>
 
 <h2> Maandag 30/11/2026 </h2>
+
+<h3> HTML Structuur en formulieren </h3>
+<p> Ik heb het account gemaakt en toegevoegd en de html code van het formulier toegvoegd aan mijn html. </p>
+
+<h3> Welingelichte cookie consent opdracht </h3>
+<img src="readme-images/cookieopdracht.png" alt="geschreven opdracht over cookie onderzoek" width="400">
+
+<img src="readme-images/cookieopdracht2.png" alt="geschreven opdracht over cookie onderzoek" width="400">s
