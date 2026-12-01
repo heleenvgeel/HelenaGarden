@@ -517,3 +517,5 @@ Zet de antwoorden in je Readme.</li>
 
 <img src="readme-images/hoverster1.png" alt="hover ster afbeelding" width="500">
 <p> Nadat het was gelukt wou ik uitproberen of ik ook de kleur zou kunnen veranderen. Ik had het eerst zelf geprobeerd maar het werkte niet dus heb uiteindelijk aan AI gevraagd hoe je dit kan doen. Het is dus uiteindelijk gelukt door er een filter overheen te doen bij de hover. </p>
+
+<h2> Maandag 30/11/2026 </h2>
