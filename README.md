@@ -546,5 +546,7 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <p> Ik heb geleerd wat de structuur van een formulier is en hoe je die gebruikt. (Zoals fieldset/ legend/ label/ input) en hoe je een checkbox maakt. </p>
 
 <h3> Stap 2: Formulieren vormgeven </h3>
+<img src="readme-images/formulier2.png" alt="screenshot van de code van een formulier in css" width="400">
+<p> Ik snap hoe je aanpassingen maakt om het formulier mooier te maken in css. Ik vind het alleen nog moeilijk om bepaalde elementen aan te spreken en wat ik daarvoor moet gebruiken wat vaker terug is gekomen en padding en margin onderscheiden gaat nog wel eens fout. </p>
 
 <h3> Stap 3: de states van een formulier </h3>

@@ -20,6 +20,8 @@ html {
   --rood: #8b0000;
 
   --whitespace: 1rem;
+
+  font-family: system-ui;
 }
 
 *,
@@ -152,4 +154,49 @@ h1 {
 }
 .ster p {
   margin: 0;
+}
+
+form {
+  max-width: 30em;
+}
+
+label {
+  display: grid;
+  gap: 0.25em;
+}
+
+label:has(input[type="checkbox"]) {
+  display: flex;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 7lh;
+  padding: 1em;
+  caret-color: #8b0000;
+}
+
+input,
+textarea {
+  font: inherit;
+  color: #8b0000;
+}
+
+fieldset {
+  border: none;
+  padding: 1em;
+  background: #023909;
+  margin-block-end: 1.5em;
+  margin-left: 2em;
+}
+
+legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -em;
+  padding: 0.5em 1em 0.5em;
+  font-weight: bold;
+  border: solid white;
 }
