@@ -522,8 +522,20 @@ Zet de antwoorden in je Readme.</li>
 
 <h3> HTML Structuur en formulieren </h3>
 <p> Ik heb het account gemaakt en toegevoegd en de html code van het formulier toegvoegd aan mijn html. </p>
+<img src="readme-images/formulier.png" alt="digitale garden met onderin een klein formulier" width="400">
 
 <h3> Welingelichte cookie consent opdracht </h3>
 <img src="readme-images/cookieopdracht.png" alt="geschreven opdracht over cookie onderzoek" width="400">
 
 <img src="readme-images/cookieopdracht2.png" alt="geschreven opdracht over cookie onderzoek" width="400">s
+
+<h3> Checkout Maandag </h3>
+<ul> 1. Wat zijn HTML landmark role elements? </ul>
+<p>HTML landmark role elements geven structuur aan een webpagina. Ze geven aan welk onderdeel welke functie heeft zoals de header, main en footer. Hierdoor kunnen mensen die een screenreader gebruiken door de website gaan. </p>
+
+<ul> 2. Wat zijn heading elementen en hoe horen deze 'genest' te worden? </ul>
+<p>Heading elementen zijn de koppen en tussenkoppen van een webpagina. Ze moeten in een logische volgorde worden genest. Je begint met één h1 als hoofdtitel, gebruikt h2 voor subonderdelen en h3 voor onderdelen daarbinnen. je moet geen niveaus overslaan zodat de structuur voor sreenreaders duidelijk blijft. </p>
+
+<ul> 3. Hoe ga jij met cookies om? Beschrijf jouw beweegredenen en of die zijn veranderd na het volgen van deze workshop. </ul>
+<p> Voorheen accepteerde ik altijd alle cookies, omdat ik zo snel mogelijk verder wilde op de website. Ik besefte eigenlijk nooit waar ik toestemming voor gaf en wat er met mijn gegevens gebeurde. Sinds kort weiger ik altijd de onnodige cookies, omdat ik bewuster ben geworden van mijn online privacy. 
+Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites je proberen te sturen richting het accepteren van cookies. </p>
