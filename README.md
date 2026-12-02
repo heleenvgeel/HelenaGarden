@@ -555,6 +555,23 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <h2> Woensdag 02/11/2026 </h2>
 
 <h3> Dark Pattern Herontwerp </h3>
-<img src="readme-images/herontwerpdark.png" alt="schets van herontwerp" width="300">
-<img src="readme-images/herontwerpdark1.png" alt="schets van herontwerp" width="300">
-<img src="readme-images/herontwerpdark2.png" alt="schets van herontwerp" width="300">
+<img src="readme-images/herontwerpdark.png" alt="schets van herontwerp" width="200">
+<img src="readme-images/herontwerpdark1.png" alt="schets van herontwerp" width="200">
+<img src="readme-images/herontwerpdark2.png" alt="schets van herontwerp" width="200">
+
+<p> Wij hebben de website temu gekozen omdat die veel misleidende dingen heeft. Zoals zeggen dat je iets hebt gewonnen en dat het 0 euro is en eigelijk allemaal dingen aanvast zit zoals een bedrag dat je eerst moet spenderen. Daarom voor het herontwerp hebben bedacht dat de voorwaarden eerst duidelijk worden verteld en dat het niet als gratis wordt aangeboden. </p>
+
+<h3> Toetsenbord opdracht (ns screenreader) </h3>
+<p> Om een reis te plannen in NS met alleen het toetsenbord was op het begin frusterend omdat het niet deed wat ik wou maar langzamerhand snap je welke knoppen je moet indrukken. </p>
+<img src="readme-images/spiekbrieftoetsenbord.png" alt="spiekbriefje van toetsbord bedienen" width="300">
+
+<h3> Checkout (02/11/2026) </h3>
+<ul> 1. Wat is een wireflow en wat heb je er aan? </ul>
+<p> Een wireflow is een schematische tekening van een pagina's. Het toont een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet. </p>
+
+<ul> 2. Wat zijn dark UX patterns? </ul>
+<p> Het zijn ontwerptechnieken die worden gebruikt om de gebruiker te misleiden of manipuleren om iets te doen wat ze eigenlijk niet willen of door hebben. </p>
+<p> 3 voorbeelden: </p>
+<li> Cookie banners: De knop om alle cookies te accepteren veel opvallender maken, zodat de gebruiker sneller hierop zou klikken en/of deze richting op wordt geduwt. </li>
+<li> Hidden cost: Pas bij het afrekenen worden extra kosten toegevoegd die eerder niet zichtbaar waren. </li>
+<li> Roach motel: Het is dan heel makkelijk een abonnement af te sluiten maar heel moeilijk om het af te zeggen. </li>
