@@ -57,7 +57,7 @@ img:hover {
 header {
   font-family: Christmasletters;
   text-align: center;
-  font-size: 4em;
+  /* font-size: 4em; */
   padding-top: 0;
 }
 
@@ -68,14 +68,14 @@ h3 {
 
 header h3 {
   color: chocolate;
-  font-size: 0.5em;
+  /* font-size: 0.5em; */
   font-family: Helenaletter;
   margin: 0;
 }
 
 p {
   color: chocolate;
-  font-size: 0.4em;
+  /* font-size: 0.4em; */
   font-family: Helenaletter;
 }
 
@@ -88,8 +88,8 @@ p {
     font-size: 0.2em;
   }
 
-  p {
-    font-size: 0.4em;
+  p header {
+    font-size: 0.5em;
   }
 }
 
@@ -97,6 +97,7 @@ nav a {
   color: chocolate;
   font-family: Helenaletter;
   justify-content: flex-start;
+  font-size: 2em;
 }
 
 body {
@@ -163,8 +164,10 @@ h1 {
   grid-column: 3;
   grid-row: 4;
 }
+
 .ster p {
   margin: 0;
+  color: azure;
 }
 
 form {
