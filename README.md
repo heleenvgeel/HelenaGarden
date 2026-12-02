@@ -553,3 +553,8 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <img src="readme-images/formulier3.png" alt="screenshot van de code van een formulier in css" width="400">
 
 <h2> Woensdag 02/11/2026 </h2>
+
+<h3> Dark Pattern Herontwerp </h3>
+<img src="readme-images/herontwerpdark.png" alt="schets van herontwerp" width="300">
+<img src="readme-images/herontwerpdark1.png" alt="schets van herontwerp" width="300">
+<img src="readme-images/herontwerpdark2.png" alt="schets van herontwerp" width="300">
