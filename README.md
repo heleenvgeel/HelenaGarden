@@ -575,3 +575,16 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <li> Cookie banners: De knop om alle cookies te accepteren veel opvallender maken, zodat de gebruiker sneller hierop zou klikken en/of deze richting op wordt geduwt. </li>
 <li> Hidden cost: Pas bij het afrekenen worden extra kosten toegevoegd die eerder niet zichtbaar waren. </li>
 <li> Roach motel: Het is dan heel makkelijk een abonnement af te sluiten maar heel moeilijk om het af te zeggen. </li>
+
+<h2> Practicum: Position + Dialogs (02/12/2026) </h2>
+
+<h3> Oefening 1 </h3>
+<img src="readme-images/practicumsticky.png" alt="screenshot code css van oefening" width="300">
+<img src="readme-images/practicumsticky1.png" alt="screenshot code css van oefening" width="300">
+<p> Dit practicum vond ik best moeilijk om zelfstandig te maken ik moest vaker even spieken bij de uitwerkingen om te begrijpen wat ik moest doen. Verder is het uiteindelijk gelukt behalve afbeelding 2. Ik heb geprobeerd aanpassingen te maken zodat het werkt maar maakte het niet beter. </p>
+
+<h3> Oefening 2 </h3>
+<img src="readme-images/practicumsticky2.png" alt="screenshot code css van oefening" width="300">
+
+<h3> Oefening 3 </h3>
+?
