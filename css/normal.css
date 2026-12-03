@@ -55,41 +55,47 @@ img:hover {
 }
 
 header {
-  font-family: Christmasletters;
   text-align: center;
-  /* font-size: 4em; */
-  padding-top: 0;
 }
 
-h3 {
-  color: #e88e45;
-  font-size: 2em;
+header h1 {
+  margin: 0;
+  line-height: 1em;
+  font-family: Christmasletters;
+  font-size: 7.5em;
 }
 
 header h3 {
-  color: chocolate;
-  /* font-size: 0.5em; */
+  color: #e88e45;
   font-family: Helenaletter;
+  font-size: 2.5em;
   margin: 0;
+  border: solid #570000;
+  padding-bottom: 6px;
+  padding-top: 0;
+  line-height: 20px;
+  margin-bottom: 1em;
 }
 
-p {
-  color: chocolate;
-  /* font-size: 0.4em; */
+header p {
   font-family: Helenaletter;
+  color: #fabc8a;
+  font-size: 1.5em;
+  line-height: 1.5px;
+  border: solid #570000;
 }
 
 @media (width <=40em) {
-  header {
+  header h1 {
+    font-size: 4em;
+  }
+
+  header h3 {
     font-size: 2em;
   }
 
-  h3 header {
-    font-size: 0.2em;
-  }
-
-  p header {
-    font-size: 0.5em;
+  header p {
+    font-size: 1em;
   }
 }
 
@@ -98,6 +104,12 @@ nav a {
   font-family: Helenaletter;
   justify-content: flex-start;
   font-size: 2em;
+}
+
+p {
+  color: chocolate;
+  /* font-size: 0.4em; */
+  font-family: Helenaletter;
 }
 
 body {
@@ -118,11 +130,6 @@ ul {
   margin-left: 1em;
   display: flex;
   gap: 1em;
-}
-
-h1 {
-  margin: 0;
-  line-height: 1em;
 }
 
 .ster1 {

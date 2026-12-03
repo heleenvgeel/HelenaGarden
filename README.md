@@ -576,7 +576,7 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <li> Hidden cost: Pas bij het afrekenen worden extra kosten toegevoegd die eerder niet zichtbaar waren. </li>
 <li> Roach motel: Het is dan heel makkelijk een abonnement af te sluiten maar heel moeilijk om het af te zeggen. </li>
 
-<h2> Practicum: Position + Dialogs (02/12/2026) </h2>
+<h2> Practicum: Position + Dialogs </h2>
 
 <h3> Oefening 1 </h3>
 <img src="readme-images/practicumsticky.png" alt="screenshot code css van oefening" width="300">
@@ -588,3 +588,7 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 
 <h3> Oefening 3 </h3>
 ?
+
+<h2> Practicum Responsive grid + Grid-areas (02/12/2026) </h2>
+
+<h3> Digitale Garden </h3>
