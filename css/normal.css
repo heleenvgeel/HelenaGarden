@@ -35,6 +35,12 @@ html {
   box-sizing: border-box;
 }
 
+body {
+  background-color: var(--background);
+  color: var(--color);
+  font-family: Helenaletter;
+}
+
 main {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -81,6 +87,7 @@ header p {
   color: #fabc8a;
   font-size: 1.5em;
   line-height: 1.5px;
+  margin-bottom: 4em;
 }
 
 nav a {
@@ -89,6 +96,10 @@ nav a {
   justify-content: flex-start;
 
   padding: 0.3em;
+}
+
+nav a:hover {
+  color: rgb(255, 193, 157);
 }
 
 ul {
@@ -122,17 +133,8 @@ ul {
 
 p {
   color: chocolate;
-  /* font-size: 0.4em; */
   font-family: Helenaletter;
-}
-
-body {
-  background-color: var(--background);
-  color: var(--color);
-  font-family: Helenaletter;
-}
-
-footer {
+  font-size: 1.5em;
 }
 
 .ster1 {
@@ -259,4 +261,7 @@ button {
   border-color: beige;
   font-family: inherit;
   padding: 0.5em 1em;
+}
+
+footer {
 }
