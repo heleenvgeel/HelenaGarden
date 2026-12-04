@@ -70,7 +70,6 @@ header h3 {
   font-family: Helenaletter;
   font-size: 2.5em;
   margin: 0;
-  border: solid #570000;
   padding-bottom: 6px;
   padding-top: 0;
   line-height: 20px;
@@ -82,7 +81,6 @@ header p {
   color: #fabc8a;
   font-size: 1.5em;
   line-height: 1.5px;
-  border: solid #570000;
 }
 
 @media (width <=40em) {
