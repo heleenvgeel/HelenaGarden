@@ -599,4 +599,20 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 
 <p> Mijn css was heel erg rommelig waardoor bepaalde elementen niet werden aangesproken die wel aangesproken zouden moeten worden. Dit zou later ook een probleem worden met het screenreaden.</p>
 
-<p> Ik heb daarom de benamingen in de header aangepast zodat dat duidelijk is wat ik aanspreek in de header en wat in de header zit. Enige wat nog niet werkt is dat de P tekst over elkaar overlopen. </p>
+<p> Ik heb daarom de benamingen in de header aangepast zodat dat duidelijk is wat ik aanspreek in de header en wat in de header zit. Enige wat nog niet werkt is dat de P tekst over elkaar overlopen. (bleek aan de line-height te liggen) </p>
+
+<h3> Feedback sprint 2 </h3>
+
+<li> H1 en h3 kwamen na elkaar. Dat kan niet dus dat moet ik aanpassen.
+Daarnaast was het advies om h1 en h3 samen te voegen en dan door middel van span de styling kunnen aanpassen.</li>
+
+<li> Visual: 
+Sterren mogen groter voor iPhone model en de tekst 
+Experimenteren met de titel, misschien blok elementen toevoegen en de grote zodat er meer contrast komt en interessanter. </li>
+
+<li> Radial-gradient over hele website om een soort gloed effect te creëren </li>
+
+<li> Css. Cornershape —> lint opties 
+css.random </li>
+
+<li> Afbeelding rechtop learning log </li>

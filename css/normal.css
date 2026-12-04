@@ -24,7 +24,7 @@ html {
   font-family: system-ui;
 
   --bg-invalid: lightpink;
-  --bg-valid: rgb(133, 199, 0);
+  --bg-valid: rgb(37, 53, 5);
   --highlight-valid: green;
   --highlight-invalid: deeppink;
 }
