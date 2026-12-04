@@ -131,10 +131,17 @@ ul {
   }
 }
 
-p {
+main p {
   color: chocolate;
   font-family: Helenaletter;
   font-size: 1.5em;
+  margin: 0;
+}
+
+@media (width <=40em) {
+  main p {
+    font-size: 0.8em;
+  }
 }
 
 .ster1 {
