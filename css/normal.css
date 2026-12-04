@@ -99,17 +99,18 @@ header h1 {
   margin: 0;
   line-height: 1em;
   font-family: Christmasletters;
-  font-size: 7.5em;
+  font-size: 5em;
 }
 
-header h3 {
+header span {
+  display: block;
   color: #e88e45;
   font-family: Helenaletter;
-  font-size: 2.5em;
+  font-size: 1em;
   margin: 0;
   padding-bottom: 6px;
   padding-top: 0;
-  line-height: 20px;
+
   margin-bottom: 1em;
 }
 
@@ -144,11 +145,11 @@ ul {
 
 @media (width <=40em) {
   header h1 {
-    font-size: 4em;
+    font-size: 3em;
   }
 
-  header h3 {
-    font-size: 1.5em;
+  header span {
+    font-size: 0.8em;
   }
 
   header p {
