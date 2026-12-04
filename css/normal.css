@@ -45,6 +45,7 @@ main {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1em;
+  margin-top: 5em;
 }
 
 img {
@@ -87,7 +88,6 @@ header p {
   color: #fabc8a;
   font-size: 1.5em;
   line-height: 1.5px;
-  margin-bottom: 4em;
 }
 
 nav a {
