@@ -57,7 +57,7 @@ main {
 }
 
 img {
-  max-width: 70%;
+  max-width: 90%;
   background-image: radial-gradient(var(--wit) 3%, transparent 45%);
   transition:
     transform 1.3s ease,
@@ -67,6 +67,16 @@ img {
 img:hover {
   transform: scale(1.9);
   filter: sepia(100%) saturate(300%);
+}
+
+@media (width <=40em) {
+  img {
+    max-width: 85%;
+  }
+
+  main p {
+    font-size: 0.9em;
+  }
 }
 
 header {
@@ -97,16 +107,17 @@ header {
 
 header h1 {
   margin: 0;
+  margin-top: 0.5em;
   line-height: 1em;
   font-family: Christmasletters;
-  font-size: 5em;
+  font-size: 8rem;
 }
 
 header span {
   display: block;
   color: #e88e45;
   font-family: Helenaletter;
-  font-size: 1em;
+  font-size: 5rem;
   margin: 0;
   padding-bottom: 6px;
   padding-top: 0;
@@ -117,7 +128,10 @@ header span {
 header p {
   font-family: Helenaletter;
   color: #fabc8a;
-  font-size: 1.5em;
+  font-size: 2em;
+  margin: 0;
+  margin-left: 1em;
+  margin-right: 1em;
 }
 
 nav a {
@@ -174,7 +188,7 @@ main p:hover {
 
 @media (width <=40em) {
   main p {
-    font-size: 0.8em;
+    font-size: 0.9em;
   }
 }
 
