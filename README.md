@@ -616,3 +616,14 @@ Experimenteren met de titel, misschien blok elementen toevoegen en de grote zoda
 css.random </li>
 
 <li> Afbeelding rechtop learning log </li>
+
+<h3> digitale garden </h3>
+
+<p> Ik heb de feedback toegepast van het veranderen van de h1-h3 in de header naar allemaal onder h1 zetten met een span. Verder heb ik aanpassingen gemaakt zodat het beter fluide is en ook bepaalde witruimtes tussen tekst aangepast. </p>
+
+<p> Ook heb ik de sterren groter gemaakt (met de tekst) en fluide gemaakt. </p>
+
+<img src="readme-images/gardengradient.png" alt="kerst digitale garden" width="300">
+<img src="readme-images/gardengradient1.png" alt="kerst digitale garden met code" width="300">
+
+<p> Uit het feedback moment kwam ook het idee om misschien een gradient over de website te doen voor een soort gloed. Ik heb de code die justus mij heeft doorgestuurd in mijn code geplakt. het effect vind ik heel leuk, verder ben ik een beetje gaan experimenteren met verschillende kleuren en geeft het veel meer diepte. </p>

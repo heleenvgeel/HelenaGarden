@@ -49,6 +49,33 @@ body {
   font-family: Helenaletter;
 }
 
+body {
+  position: relative;
+  overflow-x: clip; /* prevents horizontal scrollbars from the blur */
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: -15vmax;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90vmax;
+  height: 90vmax;
+  background: radial-gradient(
+    circle,
+    rgba(255, 0, 0, 0.35) 20%,
+    rgba(183, 73, 0, 0.2) 45%,
+    transparent 50%
+  );
+
+  filter: blur(80px);
+
+  pointer-events: none;
+
+  z-index: 9999;
+}
+
 main {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
