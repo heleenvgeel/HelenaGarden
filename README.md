@@ -617,7 +617,7 @@ css.random </li>
 
 <li> Afbeelding rechtop learning log </li>
 
-<h3> digitale garden </h3>
+<h3> Digitale garden </h3>
 
 <p> Ik heb de feedback toegepast van het veranderen van de h1-h3 in de header naar allemaal onder h1 zetten met een span. Verder heb ik aanpassingen gemaakt zodat het beter fluide is en ook bepaalde witruimtes tussen tekst aangepast. </p>
 
