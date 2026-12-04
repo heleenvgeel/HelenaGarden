@@ -591,4 +591,12 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 
 <h2> Practicum Responsive grid + Grid-areas (02/12/2026) </h2>
 
+<h2> Vrijdag 04/12/2026 </h2>
+
 <h3> Digitale Garden </h3>
+
+<img src="readme-images/headerdingen.png" alt="screenshot code css van digitale garden" width="400">
+
+<p> Mijn css was heel erg rommelig waardoor bepaalde elementen niet werden aangesproken die wel aangesproken zouden moeten worden. Dit zou later ook een probleem worden met het screenreaden.</p>
+
+<p> Ik heb daarom de benamingen in de header aangepast zodat dat duidelijk is wat ik aanspreek in de header en wat in de header zit. Enige wat nog niet werkt is dat de P tekst over elkaar overlopen. </p>

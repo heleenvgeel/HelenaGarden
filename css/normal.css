@@ -83,25 +83,41 @@ header p {
   line-height: 1.5px;
 }
 
+nav a {
+  color: chocolate;
+  font-family: Helenaletter;
+  justify-content: flex-start;
+
+  padding: 0.3em;
+}
+
+ul {
+  list-style-type: none;
+  text-align: left;
+  padding: 0;
+  margin-top: 1em;
+  margin-left: 1em;
+  display: flex;
+  gap: 1em;
+  font-size: 1.5em;
+}
+
 @media (width <=40em) {
   header h1 {
     font-size: 4em;
   }
 
   header h3 {
-    font-size: 2em;
+    font-size: 1.5em;
   }
 
   header p {
     font-size: 1em;
   }
-}
 
-nav a {
-  color: chocolate;
-  font-family: Helenaletter;
-  justify-content: flex-start;
-  font-size: 2em;
+  ul {
+    font-size: 1em;
+  }
 }
 
 p {
@@ -117,17 +133,6 @@ body {
 }
 
 footer {
-}
-
-ul {
-  list-style-type: none;
-  text-align: left;
-  font-size: 0.3em;
-  padding: 0;
-  margin-top: 1em;
-  margin-left: 1em;
-  display: flex;
-  gap: 1em;
 }
 
 .ster1 {
