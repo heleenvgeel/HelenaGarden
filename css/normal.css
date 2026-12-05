@@ -13,13 +13,13 @@
 html {
   color-scheme: light dark;
 
-  /* --background: light-dark(
+  --background: light-dark(
     linear-gradient(#ed1b1b, #8b0000),
     linear-gradient(rgb(203, 19, 19), #570000)
-  ); */
+  );
 
-  --background: light-dark(#8b0000, #570000);
-  --color: light-dark(white, Lavender);
+  /* --background: light-dark(#8b0000, #570000);
+  --color: light-dark(white, Lavender); */
 
   --wit: white;
   --rood: #8b0000;
