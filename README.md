@@ -586,10 +586,16 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <h3> Oefening 2 </h3>
 <img src="readme-images/practicumsticky2.png" alt="screenshot code css van oefening" width="300">
 
-<h3> Oefening 3 </h3>
-?
-
 <h2> Practicum Responsive grid + Grid-areas (02/12/2026) </h2>
+<h3> Oefening 1 </h3>
+<img src="readme-images/practicumgrid.png" alt="code van practicum over grid" width="300">
+
+<h3> Oefening 2 </h3>
+
+<img src="readme-images/practicumgrid1.png" alt="code van practicum over grid" width="300">
+
+<h3> Oefening 3 </h3>
+<img src="readme-images/practicumgrid2.png" alt="code van practicum over grid" width="300">
 
 <h2> Vrijdag 04/12/2026 </h2>
 
