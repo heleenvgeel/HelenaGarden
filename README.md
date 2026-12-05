@@ -627,3 +627,19 @@ css.random </li>
 <img src="readme-images/gardengradient1.png" alt="kerst digitale garden met code" width="300">
 
 <p> Uit het feedback moment kwam ook het idee om misschien een gradient over de website te doen voor een soort gloed. Ik heb de code die justus mij heeft doorgestuurd in mijn code geplakt. het effect vind ik heel leuk, verder ben ik een beetje gaan experimenteren met verschillende kleuren en geeft het veel meer diepte. </p>
+
+<p> Maar omdat het over de wesite is zie je bijvoorbeeld ook bij het formulier dan een rode ronde gloed wat ik niet mooi vind. Dus ga ik kijken og ik de gradient op de achtergrond kan doen. </p>
+
+<h3> W3C validatie Opdracht </h3>
+
+<img src="readme-images/valide.png" alt="lijst met  info over code van website" width="300">
+
+<p> Ik had eerst een verkeerde URL erin gezet waardoor ik heel veel errors te zien kreeg, maar dat klopte dus niet. Ik heb uiteindelijk mijn HTML code erin geplakt en daar kwam vervolgens uit dat er geen errors of warnings waren. </p>
+
+<h3> Checkout Vrijdag 4/12/2026 </h3>
+
+<li> Wat is HTML validatie, waarom is het belangrijk en hoe heb je dat vandaag uitgevoerd? </li>
+<p> HTML-validatie is het controleren of je HTML-code aan de officiële regels voldoet. Dit is belangrijk omdat een website er goed uit kan zien, terwijl er toch fouten in kunnnen zitten. Vandaag heb ik met de W3C-validator mijn HTML gecontroleerd en er zaten geen errors en warnings in. </p>
+
+<li> Welke feedback heb je ontvangen tijdens het gesprek met je docenten? </li>
+<p> Ik had een foutje in de hierarchie van tekst, dat ik heb aangepast. Verder heb ik nog tips en mogelijkheden ontvangen voor te gebruiken in de garden. Feedback was ook om te beginnen met het lint door de pagina te maken en experimenteren. </p>
