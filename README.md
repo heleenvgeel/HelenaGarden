@@ -701,3 +701,10 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/popup.png" alt="html en css code van popup" width="450">
 <p> Verder heb ik besloten om pop-up te maken, zodat je op de pagina blijft. Hiervoor heb ik naar de code van fe gekeken (hoe zij dat had gedaan) en kleine aanpassingen aan chatgpt gevraagd zoals wat ik moet gebruiken om de achtergrond ook te kunnen veranderen of de pop-up in css moet aanspreken (met een #) </p>
 <p> Ik ben nog aan het overwegen om misschien met de vorm van de pop-up mee te experimenteren </p>
+
+<img src="readme-images/snoweffect.png" alt="html en css code van popup" width="500">
+<p> Ik ben online gaan zoeken naar code voor animatie van sneeuw. Daarvoor had ik er een gevonden en heb ik de code toegevoegd aan mijn code. Dit werkte alleen niet omdat het andere programmeer vormen had. Ik heb daarom aan chatgpt gevraagd hoe ik dit alsnog kon laten werken. (met keyframes en javascript is het gelukt)
+
+<img src="readme-images/achtergrondgradient.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
+<img src="readme-images/gradientachtergrond1.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
+<p> Verder is het gelukt om een radial-gradient op de achtergrond toe te voegen. Ik weet niet precies waarom het eerst niet werkte omdat ik nu hetzelfde had geprobeerd. Door de gradient krijgt de website meteen meer diepte en is het al meteen minder statisch. </p>

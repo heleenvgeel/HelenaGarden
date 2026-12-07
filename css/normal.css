@@ -13,7 +13,6 @@
 html {
   color-scheme: light dark;
 
-  --background: light-dark(#8b0000, #000d29);
   --color: light-dark(white, Lavender);
 
   --background: light-dark(
