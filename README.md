@@ -649,3 +649,8 @@ css.random </li>
 
 <li> Welke feedback heb je ontvangen tijdens het gesprek met je docenten? </li>
 <p> Ik had een foutje in de hierarchie van tekst, dat ik heb aangepast. Verder heb ik nog tips en mogelijkheden ontvangen voor te gebruiken in de garden. Feedback was ook om te beginnen met het lint door de pagina te maken en experimenteren. </p>
+
+<h2> Maandag 07/12/2026 </h2> 
+<img src="readme-images/Bi-weekly2.png" alt="lijst met  info over code van website" width="300">
+
+<img src="readme-images/Bi-weekly2.1.png" alt="lijst met  info over code van website" width="300">
