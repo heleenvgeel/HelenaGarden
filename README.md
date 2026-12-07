@@ -654,3 +654,41 @@ css.random </li>
 <img src="readme-images/Bi-weekly2.png" alt="lijst met  info over code van website" width="300">
 
 <img src="readme-images/Bi-weekly2.1.png" alt="lijst met  info over code van website" width="300">
+
+<h3> toegankelijkheid testen </h3>
+
+<h3> Feetjes wereld Digitale website </h3>
+<h4> 1. Screenreader </h4>
+<li> Kopjes benoemt die niet duidelijk. </li>
+<li> Screenreader leest alles wel op volgorde op maar niet duidelijke beschrijving </li>
+<li> knoppen en linkjes worden goed benoemd  </li>
+<li> mist aankondiging formulier, gaat meteen naar naam invullen </li>
+
+<h3> Helena's christmas garden </h3>
+<h4> 1. screenreader </h4>
+<li>⁠ ⁠Sterretjes noemt hij als link, maar moeten een knop zijn. </li>
+<li> ⁠Betere beschrijving van wat er gebeurd als je op de knop drukt. </li>
+<li> ⁠Formulier mist in de lijst van headings </li>
+<li> ⁠Voor de kopjes heb je een H2 en .visually-hidden  nodig. Zo wordt er duidelijk voorgelezen dat het een titel is zonder dat het zichbaar is op je website. </li>
+
+<h4> 2. Toetsenbord </h4>
+<li> Van de light en dark- mode knopjes kan je alleen naar de darkmode </li>
+<li> focus-state mag iets duidelijker </li>
+<li> De random link moet weg </li>
+<li> Bij het indrukken van knoppen of linken word je niet doorgestuurd naar het goede </li>
+<li> nog geen skip-link </li>
+
+<h4> 3. WCAG checklist </h4>
+
+<h3> Checkout maandag 7/12/2026 </h3>
+ <li> Waar staat WCAG en A11y voor? </li>
+ <p> WCAG staat voor Web Content Accessibility Guidelines en zijn richtlijnen om websites voor iedereen toegankelijk te maken en voor mensen met beperkingen. A11y staat voor accessibility dat gaat over de digitale toegankelijkheid.  </p>
+
+ <li> Wat vind je lastiger, je laptop/websites alleen met een toetsenbord bedienen of met een screenreader? Waarom? Waar moet je nog mee oefenen? </li>
+ <p> Ik vind de screenreader lastiger omdat het soms lastig te begrijpen is wat die voorleest en hoe kun je dat verbeteren. Met het toetsenbord bedienen is ook lastig maar ik denk dat als je eenmaal weet hoe je het moet doen wel gaat. </p>
+
+ <li> Met welke beperking rekening houden vind je het meest lastig? 
+Vind je dat je beperkt wordt in wat je kunt ontwerpen?
+Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden? </li>
+
+<p> Mij lijkt voor visuele beperkingen rekening houden het lastigste. Als de gebruiker helemaal blind is, is het belangrijk om de screenreader heel goed te hebben en beperkingen waar ze wel nog visueel iets kunnen zien lijkt mij lastig omdat met veel dingen rekening moet houden. Bijvoorbeeld kleur of omlijningen. Ik dacht eerst dat je wel beperkt word in je ontwerp, maar ik denk dat je zeker met een basis verder kunt uitbreiden hoewel het wel meer tijd kost lijkt mij. </p>
