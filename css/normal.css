@@ -76,7 +76,7 @@ img:hover {
 
 @media (width <=40em) {
   img {
-    max-width: 85%;
+    max-width: 100%;
   }
 
   main p {
@@ -207,6 +207,21 @@ main p:hover {
   grid-row: 1;
 }
 
+#muziek {
+  background-color: var(--background);
+  color: var(--color);
+  border: 2px solid #e88e45;
+  border-radius: 1em;
+  padding: 3em;
+  width: 80%;
+  max-width: 35em;
+}
+
+#muziek::backdrop {
+  background-color: rgba(0, 9, 27, 0.6);
+  backdrop-filter: blur(4px);
+}
+
 .ster2 {
   display: flex;
   align-items: center;
@@ -240,6 +255,20 @@ main p:hover {
 .ster p {
   margin: 0;
   color: azure;
+}
+
+main button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font-family: inherit;
+}
+
+main button:hover {
+  background: none;
+  border: none;
+  box-shadow: none;
 }
 
 form {
@@ -296,7 +325,7 @@ button:focus {
 
 input:hover,
 textarea:hover,
-button:hover {
+form button:hover {
   background-color: #3e7c46;
   outline: 0.1em solid white;
 }

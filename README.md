@@ -553,7 +553,6 @@ Door deze les ben ik mij ook meer bewust geworden van de manier waarop websites 
 <img src="readme-images/formulier3.png" alt="screenshot van de code van een formulier in css" width="400">
 
 <h2> Woensdag 02/11/2026 </h2>
-
 <h3> Dark Pattern Herontwerp </h3>
 <img src="readme-images/herontwerpdark.png" alt="schets van herontwerp" width="200">
 <img src="readme-images/herontwerpdark1.png" alt="schets van herontwerp" width="200">
@@ -651,9 +650,9 @@ css.random </li>
 <p> Ik had een foutje in de hierarchie van tekst, dat ik heb aangepast. Verder heb ik nog tips en mogelijkheden ontvangen voor te gebruiken in de garden. Feedback was ook om te beginnen met het lint door de pagina te maken en experimenteren. </p>
 
 <h2> Maandag 07/12/2026 </h2> 
-<img src="readme-images/Bi-weekly2.png" alt="lijst met  info over code van website" width="300">
+<img src="readme-images/Bi-weekly2.png" alt="formulier met hoofdvraag en deelvragen" width="300">
 
-<img src="readme-images/Bi-weekly2.1.png" alt="lijst met  info over code van website" width="300">
+<img src="readme-images/Bi-weekly2.1.png" alt="formulier met hoofdvraag en deelvragen" width="300">
 
 <h3> toegankelijkheid testen </h3>
 
@@ -692,3 +691,9 @@ Vind je dat je beperkt wordt in wat je kunt ontwerpen?
 Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor iedereen toegankelijk is - allemaal leuke en mooie extra's toe te voegen als je bezoekers dat goed vinden? </li>
 
 <p> Mij lijkt voor visuele beperkingen rekening houden het lastigste. Als de gebruiker helemaal blind is, is het belangrijk om de screenreader heel goed te hebben en beperkingen waar ze wel nog visueel iets kunnen zien lijkt mij lastig omdat met veel dingen rekening moet houden. Bijvoorbeeld kleur of omlijningen. Ik dacht eerst dat je wel beperkt word in je ontwerp, maar ik denk dat je zeker met een basis verder kunt uitbreiden hoewel het wel meer tijd kost lijkt mij. </p>
+
+<h3> Digitale Garden </h3>
+
+<img src="readme-images/buttonster.png" alt="html en css code van button met ster" width="300">
+<p> Tijdens de screenreader test heb ik besloten om de sterren (die eerst een link waren) te veranderen naar buttons want dat zijn het en is dus logischer. </p>
+<p> Omdat in het formulier ook een button stond nam die daarvan de stijl over, dit heb ik aangepast door de sterren main button te noemen. Probleem was dat de hover wel nog bleef dus heb ik ook de knop van het formulier, form button genoemd voor de hover. </p>
