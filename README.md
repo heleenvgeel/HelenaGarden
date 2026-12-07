@@ -697,3 +697,7 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/buttonster.png" alt="html en css code van button met ster" width="300">
 <p> Tijdens de screenreader test heb ik besloten om de sterren (die eerst een link waren) te veranderen naar buttons want dat zijn het en is dus logischer. </p>
 <p> Omdat in het formulier ook een button stond nam die daarvan de stijl over, dit heb ik aangepast door de sterren main button te noemen. Probleem was dat de hover wel nog bleef dus heb ik ook de knop van het formulier, form button genoemd voor de hover. </p>
+
+<img src="readme-images/popup.png" alt="html en css code van popup" width="450">
+<p> Verder heb ik besloten om pop-up te maken, zodat je op de pagina blijft. Hiervoor heb ik naar de code van fe gekeken (hoe zij dat had gedaan) en kleine aanpassingen aan chatgpt gevraagd zoals wat ik moet gebruiken om de achtergrond ook te kunnen veranderen of de pop-up in css moet aanspreken (met een #) </p>
+<p> Ik ben nog aan het overwegen om misschien met de vorm van de pop-up mee te experimenteren </p>

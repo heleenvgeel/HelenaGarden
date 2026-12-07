@@ -232,6 +232,21 @@ main p:hover {
   grid-row: 2;
 }
 
+#tradities {
+  background-color: darkblue;
+  color: var(--color);
+  border: 2px solid #e88e45;
+  border-radius: 1em;
+  padding: 3em;
+  width: 80%;
+  max-width: 35em;
+}
+
+#tradities::backdrop {
+  background-color: rgba(0, 9, 27, 0.6);
+  backdrop-filter: blur(4px);
+}
+
 .ster3 {
   display: flex;
   align-items: center;
@@ -242,6 +257,21 @@ main p:hover {
   grid-row: 3;
 }
 
+#herinneringen {
+  background-color: rgb(1, 74, 1);
+  color: var(--color);
+  border: 2px solid #e88e45;
+  border-radius: 1em;
+  padding: 3em;
+  width: 80%;
+  max-width: 35em;
+}
+
+#herinneringen::backdrop {
+  background-color: rgba(0, 9, 27, 0.6);
+  backdrop-filter: blur(4px);
+}
+
 .ster4 {
   display: flex;
   align-items: center;
@@ -250,6 +280,21 @@ main p:hover {
 
   grid-column: 3;
   grid-row: 4;
+}
+
+#Activiteiten {
+  background-color: rgb(209, 121, 7);
+  color: var(--color);
+  border: 2px solid #ffbf8b;
+  border-radius: 1em;
+  padding: 3em;
+  width: 80%;
+  max-width: 35em;
+}
+
+#Activiteiten::backdrop {
+  background-color: rgba(0, 9, 27, 0.6);
+  backdrop-filter: blur(4px);
 }
 
 .ster p {
