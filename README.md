@@ -703,8 +703,13 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <p> Ik ben nog aan het overwegen om misschien met de vorm van de pop-up mee te experimenteren </p>
 
 <img src="readme-images/snoweffect.png" alt="html en css code van popup" width="500">
-<p> Ik ben online gaan zoeken naar code voor animatie van sneeuw. Daarvoor had ik er een gevonden en heb ik de code toegevoegd aan mijn code. Dit werkte alleen niet omdat het andere programmeer vormen had. Ik heb daarom aan chatgpt gevraagd hoe ik dit alsnog kon laten werken. (met keyframes en javascript is het gelukt)
+<p> Ik ben online gaan zoeken naar code voor animatie van sneeuw. Daarvoor had ik er een gevonden en heb ik de code toegevoegd aan mijn code. Dit werkte alleen niet omdat het andere programmeer vormen had. Ik heb daarom aan chatgpt gevraagd hoe ik dit alsnog kon laten werken. (met keyframes en javascript is het gelukt) 
+<p> https://codepen.io/YusukeNakaya/pen/NWPqvWW (link naar snoweffect) </p>
 
 <img src="readme-images/achtergrondgradient.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
 <img src="readme-images/gradientachtergrond1.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
 <p> Verder is het gelukt om een radial-gradient op de achtergrond toe te voegen. Ik weet niet precies waarom het eerst niet werkte omdat ik nu hetzelfde had geprobeerd. Door de gradient krijgt de website meteen meer diepte en is het al meteen minder statisch. </p>
+
+<img src="readme-images/snoweffect3.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
+<p> Ik had nog een andere code voor het sneeuweffect gevonden die ik iets beter vond, omdat het langzamer en zachter beweegt ipv iets sneller. Maar mijn layout wordt daardoor veranderd en weet niet hoe ik dat moet aanpassen. </p>
+<p> https://codepen.io/editor/mark_sottek/pen/01a1ba2f-9351-7f19-8059-03aade7efcac </p>
