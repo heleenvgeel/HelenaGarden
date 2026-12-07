@@ -13,13 +13,13 @@
 html {
   color-scheme: light dark;
 
-  /* --background: light-dark(
-    linear-gradient(#ed1b1b, #8b0000),
-    linear-gradient(rgb(203, 19, 19), #570000)
-  ); */
-
-  --background: light-dark(#8b0000, #570000);
+  --background: light-dark(#8b0000, #000d29);
   --color: light-dark(white, Lavender);
+
+  --background: light-dark(
+    radial-gradient(#e50000, #720101),
+    radial-gradient(#1b2b72, #000000)
+  );
 
   --wit: white;
   --rood: #8b0000;
@@ -49,7 +49,7 @@ html:has(input[name="theme"][value="dark"]:checked) {
 }
 
 body {
-  background-color: var(--background);
+  background: var(--background);
   color: var(--color);
   font-family: Helenaletter;
 }
@@ -398,4 +398,36 @@ button {
 }
 
 footer {
+}
+
+.snow-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.snow {
+  position: absolute;
+  top: -10px;
+  background-color: white;
+  border-radius: 50%;
+  animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow-container {
+    display: none;
+  }
 }
