@@ -713,3 +713,8 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/snoweffect3.png" alt="kerstwebsite met een gradient achtergrondkleur" width="200">
 <p> Ik had nog een andere code voor het sneeuweffect gevonden die ik iets beter vond, omdat het langzamer en zachter beweegt ipv iets sneller. Maar mijn layout wordt daardoor veranderd en weet niet hoe ik dat moet aanpassen. </p>
 <p> https://codepen.io/editor/mark_sottek/pen/01a1ba2f-9351-7f19-8059-03aade7efcac </p>
+
+<h2> Practicum: toegankelijkheid (dinsdag 08/12/2026) </h2>
+<img src="readme-images/practicumtoegankelijkheid.png" alt="code uitwerking van een practicum over toegankelijkheid" width="400">
+<p> Omdat de opdracht in dit practicum ging over het verbeteren van de html en ook focus en hover states toevoegen. Heb ik meer begrip gekregen over waarom je bepaalde elementen beter kunt gebruiken.</p>
+<p> Ook bij het formulier snap ik waarom een label belangrijk is om toe te voegen voor de screenreader. Verder ook andere details die de toegankelijkheid vergroter door bijvoorbeeld een ul> en li> bij meerdere linkjes toe te voegen zodat de screenreader op leest hoeveel er zijn. </p>
