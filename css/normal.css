@@ -316,6 +316,12 @@ main button:hover {
 
 form {
   max-width: 30em;
+  border: solid white;
+  padding: 1em;
+  background-color: rgba(173, 87, 87, 0.6);
+  backdrop-filter: blur(4px);
+  margin-left: 3em;
+  margin-bottom: 3em;
 }
 
 label {
@@ -344,10 +350,8 @@ textarea {
 
 fieldset {
   border: none;
-  padding: 1em;
   background: #023909;
-  margin-block-end: 1.5em;
-  margin-left: 2em;
+  margin: 1em;
 }
 
 legend {
@@ -428,4 +432,14 @@ footer {
   .snow-container {
     display: none;
   }
+}
+
+form h2 {
+  color: white;
+  margin: 1em;
+}
+
+form p {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 1em 1em 2em 1em;
 }
