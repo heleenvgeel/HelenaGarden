@@ -23,8 +23,6 @@ html {
   --wit: white;
   --whitespace: 1rem;
 
-  font-family: system-ui;
-
   --bg-invalid: lightpink;
   --bg-valid: rgb(37, 53, 5);
   --highlight-valid: green;
@@ -72,6 +70,24 @@ img:hover {
   filter: sepia(100%) saturate(300%);
 }
 
+main > button:focus-visible img {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.5);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
 @media (width <=40em) {
   img {
     max-width: 100%;
@@ -108,6 +124,10 @@ header {
   margin: 0;
 }
 
+a:focus {
+  outline: 0.25em dotted white;
+  outline-offset: 0.1em;
+}
 header h1 {
   margin: 0;
   margin-top: 0.5em;
@@ -324,6 +344,9 @@ form {
   margin-bottom: 3em;
 }
 
+@media (width <=40em) {
+}
+
 label {
   display: grid;
   gap: 0.25em;
@@ -331,25 +354,25 @@ label {
 
 label:has(input[type="checkbox"]) {
   display: flex;
-  gap: 0.25em;
+  gap: 1em;
   margin-block-end: 1em;
 }
 
 textarea {
   field-sizing: content;
-  min-height: 7lh;
-  padding: 1em;
-  caret-color: #8b0000;
+  min-height: 8lh;
 }
 
 input,
 textarea {
-  font: inherit;
-  color: #8b0000;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  margin-bottom: 0.5em;
+  padding: 0.5em;
 }
 
 fieldset {
-  border: none;
+  border: solid;
   background: #023909;
   margin: 1em;
 }
@@ -357,7 +380,6 @@ fieldset {
 legend {
   background: inherit;
   width: 100%;
-  margin: 0 -em;
   padding: 0.5em 1em 0.5em;
   font-weight: bold;
   border: solid white;
@@ -365,16 +387,17 @@ legend {
 
 input:focus,
 textarea:focus,
-button:focus {
-  outline: 0.2em solid #ff1111;
-  outline-offset: 0.2em;
+form button:focus {
+  outline: 0.25em dotted white;
+  outline-offset: 0.1em;
 }
 
 input:hover,
 textarea:hover,
 form button:hover {
-  background-color: #3e7c46;
-  outline: 0.1em solid white;
+  background-color: #ffdcdc;
+  outline: 0.3em double #ff9494;
+  outline-offset: 0.2em;
 }
 
 input:valid,
@@ -387,16 +410,18 @@ textarea:valid:focus {
   outline: 0.2em solid var(--highlight-valid);
 }
 
-fieldset:valid {
+/* fieldset:valid {
   background: var(--bg-valid);
-}
+} */
 
 button {
-  background-color: #e88e45;
-  border-radius: 5px;
+  background-color: #95cf8a;
+  border-radius: 7px;
   border-color: beige;
-  font-family: inherit;
-  padding: 0.5em 1em;
+  padding: 0.3em 1em;
+  margin-left: 1em;
+  font-size: 15px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
 }
 
 footer {
@@ -436,6 +461,7 @@ footer {
 
 form h2 {
   color: white;
+  font-size:;
   margin: 1em;
 }
 
