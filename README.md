@@ -718,3 +718,21 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/practicumtoegankelijkheid.png" alt="code uitwerking van een practicum over toegankelijkheid" width="400">
 <p> Omdat de opdracht in dit practicum ging over het verbeteren van de html en ook focus en hover states toevoegen. Heb ik meer begrip gekregen over waarom je bepaalde elementen beter kunt gebruiken.</p>
 <p> Ook bij het formulier snap ik waarom een label belangrijk is om toe te voegen voor de screenreader. Verder ook andere details die de toegankelijkheid vergroter door bijvoorbeeld een ul> en li> bij meerdere linkjes toe te voegen zodat de screenreader op leest hoeveel er zijn. </p>
+
+<h3> Digitale Garden </h3>
+<img src="readme-images/formulier4.png" alt="code uitwerking van een formulier" width="300">
+<p> Ik heb mijn aandacht weer op het formulier gericht. Na het practicum toegankelijkheid heb ik een aantal aanpassingen gedaan. Ik heb namelijk alle legends weghaald en eentje bovenaan gezet, omdat tijdens de screenreading het heel verwarrend was dat die twee keer hetzelfde zei. Verder was het ook verwarrend dat het formulier niet werd aangekondigd en geen context bij staat dus dat heb ik ook toegevoegd. Hiermee snapt de gebruiker meteen waarvoor het formulier is. </p>
+
+<img src="readme-images/formulier5.png" alt="code uitwerking van een formulier" width="200">
+<p> Ik heb ook de hover en de focus state aangepast. Ik vodn het namelijk niet helemaal in de stijl passen en mochten duidelijkere verschillen in zitten. Zo is de focus state nu doddet en de hover is dubbele omlijning met een actergrond kleru. </p>
+
+<p> Omdat het lettertype niet heel goed leesbaar is voor de kleine teksten heb ik een simpel font gebruikt, dit heb ik ook in de button toegevoegd. Ik heb ook geprobeerd een ander lettertype voor de checkbox te gebruiken maar dat is nog niet gelukt. </p>
+<img src="readme-images/formulier6.png" alt="code uitwerking van een formulier" width="300">
+<img src="readme-images/formulier7.png" alt="code uitwerking van een formulier" width="300">
+
+<p> Ik heb het formulier voor de dark mode aangepast want dezelfde kleuren van de light mode hadden niet genoeg contrast en past niet bij de stijl.</p>
+
+<img src="readme-images/skiplink.png" alt="code uitwerking van een skiplink in website" width="300">
+<p> als laatste heb ik geprobeerd een skiplink toe te voegen. Het werkt alleen nog niet en verdwijnt ook niet na het verder gaan, dus daar ga ik nog hulp bij vragen. </p>
+
+<p> Na het invullen van de WCAG checklist heb ik gecontroleerd of dingen niet te klaar waren of te dichtbij elkaar stonden. Om die reden heb ik de light en dark mode knopjes groter gemaakt want die waren vrij klein en ook de verstuur knop in het formulier. </p>
