@@ -21,8 +21,6 @@ html {
   );
 
   --wit: white;
-  --rood: #8b0000;
-
   --whitespace: 1rem;
 
   font-family: system-ui;
@@ -48,6 +46,7 @@ html:has(input[name="theme"][value="dark"]:checked) {
 }
 
 body {
+  background-color: #8b0000;
   background: var(--background);
   color: var(--color);
   font-family: Helenaletter;
