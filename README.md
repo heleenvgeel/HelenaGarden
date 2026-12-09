@@ -678,6 +678,17 @@ css.random </li>
 <li> nog geen skip-link </li>
 
 <h4> 3. WCAG checklist </h4>
+<img src="readme-images/WCAGchecklist.png" alt="ingevuld formulier van WCAG checklist" width="300">
+<h4> Aanpassingen </h4>
+<li> sterren veranderen naar buttons (niet links)</li>
+<li> Bij engelse woorden de lang attribute aanpassen </li>
+<li> focus en hover state mogen duidelijker en beter in de stijl </li>
+<li> light-dark mode knoppen groter en verstuur knop op formulier groter </li>
+<li> formulier moet aangekondigd worden </li>
+<li> skiplink moet werken </li>
+<li> high-contrast mode </li>
+<li> increase text 200% </li>
+<li> achtergrond kunnen pauseren </li>
 
 <h3> Checkout maandag 7/12/2026 </h3>
  <li> Waar staat WCAG en A11y voor? </li>
@@ -736,3 +747,5 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <p> als laatste heb ik geprobeerd een skiplink toe te voegen. Het werkt alleen nog niet en verdwijnt ook niet na het verder gaan, dus daar ga ik nog hulp bij vragen. </p>
 
 <p> Na het invullen van de WCAG checklist heb ik gecontroleerd of dingen niet te klaar waren of te dichtbij elkaar stonden. Om die reden heb ik de light en dark mode knopjes groter gemaakt want die waren vrij klein en ook de verstuur knop in het formulier. </p>
+
+<h2> Woensdag 09/12/2026 </h2>
