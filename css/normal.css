@@ -64,14 +64,6 @@ body:has(input[name="snow"]:not(:checked)) .snow-container {
 .snow-toggle {
   margin: none;
   padding-top: 1em;
-  margin-left: auto;
-
-  display: flex;
-  align-items: center;
-  width: fit-content;
-  margin-left: auto;
-  margin-top: 0.5em;
-  gap: 0.5em;
 }
 
 main {
@@ -119,6 +111,17 @@ main > button:focus-visible img {
 
   main p {
     font-size: 0.9em;
+  }
+
+  .theme {
+    font-size: 0.9rem;
+    margin-left: auto;
+  }
+
+  .theme input {
+    margin: 0;
+    width: 1em;
+    height: 1em;
   }
 }
 
