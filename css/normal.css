@@ -25,7 +25,7 @@ html {
   --input-background: light-dark(white, #283650);
   --input-color: light-dark(black, white);
   --button-background: light-dark(#95cf8a, #006403);
-  --hover-background: light-dark(#ffdcdc, #2f4b83);
+  --hover-background: light-dark(#ffb5b5, #2f4b83);
 
   --wit: white;
   --whitespace: 1rem;
@@ -354,8 +354,7 @@ form {
   padding: 1em;
   background-color: var(--form-background);
   backdrop-filter: blur(4px);
-  margin-left: 3em;
-  margin-bottom: 3em;
+  margin: 3em;
 }
 
 @media (width <=40em) {
@@ -438,6 +437,30 @@ button {
   margin-left: 1em;
   font-size: 15px;
   font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+@media (width <= 40em) {
+  form {
+    width: 90%;
+    margin: 2em auto;
+    padding: 0.5em;
+  }
+
+  form fieldset {
+    margin: 0.5em;
+    padding: 0.8em;
+    min-width: 0;
+  }
+
+  form h2 {
+    font-size: 1.5em;
+    margin: 0.5em;
+  }
+
+  form p {
+    font-size: 1em;
+    margin: 0.8em;
+  }
 }
 
 footer {
