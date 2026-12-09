@@ -64,6 +64,8 @@ body:has(input[name="snow"]:not(:checked)) .snow-container {
 .snow-toggle {
   margin: none;
   padding-top: 1em;
+  flex-basis: 100%;
+  justify-content: flex-end;
 }
 
 main {
@@ -139,6 +141,8 @@ header {
   background: transparent;
   padding: 0;
   font-size: clamp(1em, 2vw, 1.3em);
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .theme legend {
@@ -534,5 +538,10 @@ form p {
   color: black;
   padding: 0.8em 1em;
   border-radius: 0.5em;
-  transition: 0.2s;
+  transform: translateY(-200%);
+  z-index: 20;
+}
+
+.skiplink:focus {
+  transform: translateY(0);
 }
