@@ -14,11 +14,19 @@ html {
   color-scheme: light dark;
 
   --color: light-dark(white, Lavender);
+  --background: light-dark(#720101, #000000);
 
-  --background: light-dark(
-    radial-gradient(#e50000, #720101),
-    radial-gradient(#1b2b72, #000000)
-  );
+  @supports (
+    background: light-dark(
+        radial-gradient(#e50000, #720101),
+        radial-gradient(#1b2b72, #000000)
+      )
+  ) {
+    --background: light-dark(
+      radial-gradient(#e50000, #720101),
+      radial-gradient(#1b2b72, #000000)
+    );
+  }
 
   --form-background: light-dark(rgba(173, 87, 87, 0.6), rgba(30, 45, 90, 0.6));
   --fieldset-background: light-dark(#023909, #101a30);
@@ -129,6 +137,7 @@ main > button:focus-visible img {
 
 header {
   text-align: center;
+  margin-top: -10em;
 }
 
 .theme {

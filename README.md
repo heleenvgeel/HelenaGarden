@@ -767,3 +767,5 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/skippie1.png" alt="skiplink op een kerst website" width="300">
 
 <p> De skiplink werkte niet bij mij want hij bleef in beeld staan. Met hulp van fe ben ik er achtergekomen dat ik ze niet goed had aangesproken en dat ik "a:first-of-type" en "a:first-of-type:focus" moest gebruiken. Ik heb daarna de vormgeving aangepast naar iets wat veel contrast heeft maar simpel. </p>
+
+<h3> Retrospect 2 </h3>
