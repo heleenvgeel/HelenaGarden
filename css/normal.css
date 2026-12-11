@@ -381,9 +381,6 @@ form {
   margin: 3em;
 }
 
-@media (width <=40em) {
-}
-
 label {
   display: grid;
   gap: 0.25em;
@@ -532,16 +529,19 @@ form p {
   margin: 1em 1em 2em 1em;
 }
 
-.skiplink {
+body > a:first-of-type {
   position: absolute;
-  background-color: #efac75;
-  color: black;
-  padding: 0.8em 1em;
-  border-radius: 0.5em;
-  transform: translateY(-200%);
-  z-index: 20;
+  padding: 1em;
+  background: transparent;
+  color: white;
+  border-radius: 0.3em;
+  margin: 1em;
+  top: -5em;
 }
 
-.skiplink:focus {
-  transform: translateY(0);
+body > a:first-of-type:focus {
+  top: 1em;
+  outline: 0.3em solid white;
+  outline-offset: 0.3em;
+  z-index: 100;
 }
