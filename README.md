@@ -749,3 +749,8 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <p> Na het invullen van de WCAG checklist heb ik gecontroleerd of dingen niet te klaar waren of te dichtbij elkaar stonden. Om die reden heb ik de light en dark mode knopjes groter gemaakt want die waren vrij klein en ook de verstuur knop in het formulier. </p>
 
 <h2> Woensdag 09/12/2026 </h2>
+<img src="readme-images/snowie.png" alt="schets van herontwerp" width="150">
+<p> Voor de toegankelijkheid heb ik ook een knop toegevoegd om de achtergrond uit te zetten voor de mensen die niet tegen veel begweging kunnen. Hierbij heb ik wel hulp moet krijgen van chatgpt, hoe ik het laat werken maar de visuel heb ik zelf gedaan. </p>
+<p> Ik ben gaan proberen de layout de verbeteren voor telefoon maar het werkt niet.</p>
+<img src="readme-images/snowie1.png" alt="schets van herontwerp" width="300">
+<p> voor laptop werkt de code wel van de layout en dan gaat het om de skiplink en dat snow knopje onder de andere twee staan. </p>
