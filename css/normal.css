@@ -457,6 +457,31 @@ main p:hover {
   max-width: 100%;
 }
 
+#tradities .appel {
+  position: absolute;
+  width: 30%;
+  top: 20%;
+  left: 35%;
+}
+
+#tradities .vis {
+  position: absolute;
+  width: 68%;
+  top: 20%;
+  left: 17%;
+}
+
+#tradities .wafel {
+  position: absolute;
+  width: 45%;
+  top: 15%;
+  left: 27%;
+}
+
+.bord {
+  position: relative;
+}
+
 #tradities button {
   grid-column: 1 / -1;
   justify-self: center;
@@ -474,6 +499,26 @@ main p:hover {
   text-align: center;
   font-size: 1.5em;
   margin-top: 1em;
+}
+
+@media (width <= 40em) {
+  #tradities:popover-open {
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+    padding: 1em;
+    width: 90%;
+    max-height: 80dvh;
+  }
+
+  #tradities figure {
+    width: 70%;
+    margin: auto;
+    padding-top: 0.8em;
+  }
+
+  #tradities figcaption {
+    padding-bottom: 0.8em;
+  }
 }
 
 .ster3 {
