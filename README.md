@@ -787,3 +787,17 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <img src="readme-images/gardenschetsen2.png" alt="schetsen van kerstwebiste" width="400">
 <p> Ook ben ik schetsen gaan maken hoe ik de content van de pop-ups/ knoppen wil vormgeven </p>
+
+<h3> Digitale Garden content </h3>
+
+<img src="readme-images/popupmuziek.png" alt="css code van een popup met content" width="300">
+<p> Voor de muziek pop-up heb ik uiteindelijk gekozen voor het ontwerp met de record player, Dit vond ik een speels en gezellig ontwerp. </p>
+<p> De record player heb ik gemaakt in illustrator met een voorbeeld. Verder ben ik terug gegaan naar het practicum Everything images om de lp met tekst te kunnen toevoegen. </p>
+
+<img src="readme-images/popupmuziek1.png" alt="css code van een popup met content" width="300">
+<p> Door middel van  display: grid / grid-template-columns is het gelukt de twee delen naast elkaar te krijgen. Ik moest alleen wel opzoeken hoe ik ervoor zorgde dat de titel en button in het midden zitten. (grid-column: 1 / -1;). </p>
+
+<p> Verder heb ik ook nog over hovers toegevoegd aan de tekst met lp, zodat duidelijker is dat je erop kan klikken (record player voor de sier) </p>
+
+<img src="readme-images/popupmuziek2.png" alt="css code van een popup met content" width="300">
+<p> Als laatste heb ik de pop-up fluide gemaakt voor de mobiel versie en heb ik de keuze gemaakt hierbij dat de svg en tekst onder elkaar komt te staan ipv naast elkaar omdat het anders heel klein zou worden. </p>
