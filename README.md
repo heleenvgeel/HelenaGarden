@@ -775,3 +775,15 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <h3> Feedback sprint 2 </h3>
 <img src="readme-images/feedback3.png" alt="feedback van docent" width="500">
+
+<h3> Digitale garden </h3>
+
+<img src="readme-images/achtergronderror.png" alt="css code van achtergrondkleur" width="400">
+<p> De achtergrond kleur met een gradient werkte niet in de safarie browser. Ik wou daarvoor een alternatief zodat als het niet werkt een standaard rood als achtergrond gebruikt zou worden. Justus heeft geholpen dit te laten werken door middel van @support. </p>
+
+<h3> Schetsen content </h3>
+<img src="readme-images/gardenschetsen.png" alt="schetsen van kerstwebiste" width="400">
+<p> Ik heb nog wat extra schetsen gemaakt met ideeen voor de garden, zoals andere elementen en posities. </p>
+
+<img src="readme-images/gardenschetsen2.png" alt="schetsen van kerstwebiste" width="400">
+<p> Ook ben ik schetsen gaan maken hoe ik de content van de pop-ups/ knoppen wil vormgeven </p>
