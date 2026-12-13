@@ -801,3 +801,16 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <img src="readme-images/popupmuziek2.png" alt="css code van een popup met content" width="300">
 <p> Als laatste heb ik de pop-up fluide gemaakt voor de mobiel versie en heb ik de keuze gemaakt hierbij dat de svg en tekst onder elkaar komt te staan ipv naast elkaar omdat het anders heel klein zou worden. </p>
+
+<img src="readme-images/popuptrad.png" alt="css code van een popup met content" width="300">
+<p> Voor de tweede pop-up (tradities) vond ik het idee van de eettafel met de slowaakse tradities het leukst om te doen maar om helemaal een tafel in de pop-up te doen zag ik niet zitten. Daarom heb ik bedacht 3 borden met bestek toe te voegen om het idee te visualiseren. </p>
+
+<img src="readme-images/popuptrad1.png" alt="css code van een popup met content" width="300">
+<p> Om de borden naast elkaar te krijgen heb ik weer grid-template-columns gebruikt met 3 colums en om de tekst er onder te krijgen heb ik door middel van chatgpt geleerd dat je dat kan doen met figure en figcaption </p>
+
+<img src="readme-images/popuptrad2.png" alt="css code van een popup met content" width="300">
+<p> Daarna heb ik voor elke traditie een svg gemaakt in illustrator en heb ik ze apart op de bordjes geplaatst. Ik wist wel dat ik door middel van het bord position: relative te geven ik die vast zet en door middel van position: absolute; de svg op het bord kan zetten, maar heb wel aan chatgpt moeten vragen hoe ik de positie kan veranderen. </p>
+
+<img src="readme-images/popuptrad3.png" alt="css code van een popup met content" width="200">
+<img src="readme-images/popuptrad4.png" alt="css code van een popup met content" width="300">
+<p> Ik moet alleen nog uitzoeken waar ik een korte uitleg kan neerzetten/vormgeven en of ik tijd heb animatie in te doen. </p>
