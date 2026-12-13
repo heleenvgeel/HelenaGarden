@@ -769,3 +769,9 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <p> De skiplink werkte niet bij mij want hij bleef in beeld staan. Met hulp van fe ben ik er achtergekomen dat ik ze niet goed had aangesproken en dat ik "a:first-of-type" en "a:first-of-type:focus" moest gebruiken. Ik heb daarna de vormgeving aangepast naar iets wat veel contrast heeft maar simpel. </p>
 
 <h3> Retrospect 2 </h3>
+<img src="readme-images/retrospectsprint2.png" alt="retrospecht formulier sprint 2" width="400">
+<img src="readme-images/retrospectsprint2.1.png" alt="retrospecht formulier sprint 2" width="400">
+<img src="readme-images/retrospectsprint2.2.png" alt="retrospecht formulier sprint 2" width="400">
+
+<h3> Feedback sprint 2 </h3>
+<img src="readme-images/feedback3.png" alt="feedback van docent" width="500">
