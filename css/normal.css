@@ -464,6 +464,10 @@ main p:hover {
   left: 35%;
 }
 
+#tradities .appel:hover {
+  transform: rotate(360deg) scale(1.4);
+}
+
 #tradities .vis {
   position: absolute;
   width: 68%;
@@ -471,11 +475,19 @@ main p:hover {
   left: 17%;
 }
 
+#tradities .vis:hover {
+  transform: rotate(40deg);
+}
+
 #tradities .wafel {
   position: absolute;
   width: 45%;
   top: 15%;
   left: 27%;
+}
+
+#tradities .wafel:hover {
+  transform: rotate(360deg) scale(2);
 }
 
 .bord {
