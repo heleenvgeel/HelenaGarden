@@ -393,6 +393,19 @@ main p:hover {
     grid-column: 1;
     grid-row: 3;
     font-size: 1em;
+    margin: 1em;
+  }
+
+  #muziek h2 {
+    font-size: 1.3em;
+  }
+
+  #muziek li {
+    font-size: 0.6em;
+  }
+
+  #muziek button {
+    font-size: 0.8em;
   }
 }
 
