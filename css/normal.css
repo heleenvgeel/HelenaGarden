@@ -326,7 +326,6 @@ main p:hover {
   margin-top: 1em;
   grid-column: 2;
   grid-row: 2;
-  width: 100%;
   max-width: 100%;
 }
 
@@ -347,6 +346,54 @@ main p:hover {
   display: flex;
   flex-direction: column;
   gap: 1em;
+
+  grid-column: 1;
+  grid-row: 2;
+  gap: 1.5em;
+  font-size: 1.2em;
+}
+
+#muziek li:hover {
+  color: rgb(59, 26, 0);
+  transform: rotate(-15deg);
+  transition-duration: 0.4s;
+}
+
+#muziek button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  font-size: 1.2em;
+  border: 1.5px solid white;
+  padding: 0.4em;
+}
+
+#muziek button:hover {
+  color: rgb(59, 26, 0);
+  border-color: rgb(59, 26, 0);
+}
+
+@media (width <= 40em) {
+  #muziek {
+    padding: 1.5em;
+  }
+
+  #muziek:popover-open {
+    grid-template-columns: 1fr;
+    gap: 1em;
+  }
+
+  #muziek img {
+    grid-column: 1;
+    grid-row: 2;
+    width: 80%;
+    justify-self: center;
+  }
+
+  #muziek ul {
+    grid-column: 1;
+    grid-row: 3;
+    font-size: 1em;
+  }
 }
 
 .ster2 {
