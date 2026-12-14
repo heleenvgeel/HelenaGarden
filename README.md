@@ -814,3 +814,30 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <img src="readme-images/popuptrad3.png" alt="css code van een popup met content" width="200">
 <img src="readme-images/popuptrad4.png" alt="css code van een popup met content" width="300">
 <p> Ik moet alleen nog uitzoeken waar ik een korte uitleg kan neerzetten/vormgeven en of ik tijd heb animatie in te doen. </p>
+
+<h2> Maandag 14/12/2026 </h2>
+
+<h3> Play the rules opdracht </h3>
+<h3> Opdracht 1: Songtekst analyseren </h3>
+
+<h3> Checkout maandag 14/12/2026 </h3>
+<p> 1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. </p>
+
+<li> kerning: </li>
+<li> tracking: </li>
+<li> leading: </li>
+<li> flush-left & flush-right: </li>
+<li> centered: </li>
+<li> justified: </li>
+<li> indent & outdent: </li>
+<li> modular scale: </li>
+<li> movable type: </li>
+<li> focus punt: </li>
+<li> vijf soorten contrast: kleur/ grootte </li>
+<li> spatial tension </li>
+
+<p> 2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. </p>
+<li> Tussen de 40 en 70, omdat de regels dan niet de kort zijn en ook niet te lang maar precies in het midden. (het is een fijne manier van lezen)</li>
+
+<p> 3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? <p>
+<li> Ik denk de letter grootte omdat je hiermee grote verschillen kan maken tussen teksten of lettersoorten want je kan ook door dikgedrukt te maken geod verschil maken. </li>
