@@ -823,21 +823,24 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <h3> Checkout maandag 14/12/2026 </h3>
 <p> 1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. </p>
 
-<li> kerning: </li>
-<li> tracking: </li>
-<li> leading: </li>
-<li> flush-left & flush-right: </li>
-<li> centered: </li>
-<li> justified: </li>
-<li> indent & outdent: </li>
-<li> modular scale: </li>
-<li> movable type: </li>
-<li> focus punt: </li>
-<li> vijf soorten contrast: kleur/ grootte </li>
-<li> spatial tension </li>
+<li> kerning: ruimte tussen twee letters zodat ze bij elkaar passen. </li>
+<li> tracking: ruimte tussen alle letters of tekst aanpassen dat ze bij elkaar horen.</li>
+<li> leading: de regelafstand </li>
+<li> flush-left & flush-right: het links of rechts uitlijnen van tekst. </li>
+<li> centered: in het midden zetten van tekst. </li>
+<li> justified: dat rechts en links zelfde ruimte heeft.</li>
+<li> indent & outdent: het laten inspringen van tekst.</li>
+<li> modular scale: berekening voor lettergrootte zodat er samenhang is tussen de verschillen. </li>
+<li> movable type: druktechniek waarbij elke letter indiviudeel gebruikt en herbruikt wordt. </li>
+<li> focus punt: element waar als eerst aandacht naar toe gaat. </li>
+<li> vijf soorten contrast: kleur/ grootte/ contrast/ vorm/ richting </li>
 
-<p> 2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. </p>
-<li> Tussen de 40 en 70, omdat de regels dan niet de kort zijn en ook niet te lang maar precies in het midden. (het is een fijne manier van lezen)</li>
+<p> 2. Wat is jouw ideale regellengte (measure)? Leg uit waarom. </ul>
+<li> Tussen de 40 en 70, omdat de regels dan niet de kort zijn en ook niet te lang maar precies in het midden. (het is een fijne manier van lezen)</p>
 
 <p> 3. Als je in een ontwerp maar één variabele tot je beschikking had om hiërarchie aan te brengen (grootte, plaatsing, spacing, lettersoorten), welke zou je dan gebruiken en waarom? <p>
 <li> Ik denk de letter grootte omdat je hiermee grote verschillen kan maken tussen teksten of lettersoorten want je kan ook door dikgedrukt te maken geod verschil maken. </li>
+
+<h2> Dinsdag: Practicum typografie (15/12/2026) </h2>
+
+<h3> Oefening 1 </h3>
