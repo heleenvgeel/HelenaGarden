@@ -850,3 +850,6 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <li> Ik denk de letter grootte omdat je hiermee grote verschillen kan maken tussen teksten of lettersoorten want je kan ook door dikgedrukt te maken geod verschil maken. </li>
 
 <h2> Dinsdag: Practicum typografie (15/12/2026) </h2>
+
+<img src="readme-images/versie1.png" alt="vormgeving tekst van liedje" width="300">
+<p> Begin gemaakt aan een van mijn schetsen. Ik vond de layout heirvan heel interessant en hoe ik het leesbaar kan maken. </p>s
