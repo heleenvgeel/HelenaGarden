@@ -819,6 +819,14 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <h3> Play the rules opdracht </h3>
 <h3> Opdracht 1: Songtekst analyseren </h3>
+<img src="readme-images/analysemuziek.png" alt="schetsen van analyse lied" width="300">
+<p> Ik ben begonnen met eerst het lied te analyseren en een stukje daarvan te nemen. Hierbij had ik kort opgeschreven wat je hoort. Daarna ben ik door middel van lijnen wat ik hoorde gaan meer tekenen. </p>
+<p> (Vervolgens kleine tip gekregen dat het voor nu even alleen gaat om de tekst en hoe je die kan vormgeven + een andere versie van lied die beter was) </p>
+
+<img src="readme-images/liedschetsen.png" alt="schetsen van vormgeving lyric" width="300">
+<p> Vervolgens ben ik gewoon begonnen met schetsen tijdens dat ik het lied luisterde. Ik probeerde te focussen welke dingen mij opvielen en naar voren sprongen. Op die manier ben ik verschillende schetsen gaan maken. </p>
+
+<img src="readme-images/liedschetsen1.png" alt="schetsen van vormgeving lyric" width="300">
 
 <h3> Checkout maandag 14/12/2026 </h3>
 <p> 1. Leg uit wat er met de volgende termen bedoeld wordt: kerning, tracking, leading, flush-left, flush-right, centered, justified, indent, outdent, modular scale, movable type, focus punt, vijf soorten contrast, spatial tension. </p>
@@ -842,5 +850,3 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <li> Ik denk de letter grootte omdat je hiermee grote verschillen kan maken tussen teksten of lettersoorten want je kan ook door dikgedrukt te maken geod verschil maken. </li>
 
 <h2> Dinsdag: Practicum typografie (15/12/2026) </h2>
-
-<h3> Oefening 1 </h3>
