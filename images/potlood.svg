@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 303.76 229.17">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dadada;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        stroke: #1d1d1b;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #1d1d1b;
+      }
+
+      .cls-3 {
+        fill: #c6c6c6;
+      }
+
+      .cls-4 {
+        fill: #fadb7b;
+      }
+
+      .cls-5 {
+        fill: #f0846b;
+      }
+
+      .cls-6 {
+        fill: #fef17f;
+      }
+
+      .cls-7 {
+        fill: #ededed;
+      }
+
+      .cls-8 {
+        fill: #f9e6c3;
+      }
+
+      .cls-9 {
+        fill: #f6c775;
+      }
+    </style>
+  </defs>
+  <g id="Laag_2" data-name="Laag 2">
+    <polygon class="cls-6" points="55.6 140.99 204.3 38.64 221.05 64.71 70.46 165.35 55.6 160.26 55.6 140.99"/>
+  </g>
+  <g id="Laag_5" data-name="Laag 5">
+    <polygon class="cls-7" points="204.3 38.64 235.04 17.38 251.52 42.83 221.05 64.71 204.3 38.64"/>
+    <polygon class="cls-3" points="235.04 85.63 266.34 64.71 278.37 84.01 247.78 105.46 235.04 85.63"/>
+  </g>
+  <g id="Laag_6" data-name="Laag 6">
+    <polygon class="cls-1" points="221.05 64.71 251.52 42.83 266.21 64.8 235.04 85.63 221.05 64.71"/>
+  </g>
+  <g id="Laag_3" data-name="Laag 3">
+    <polygon class="cls-4" points="221.05 64.71 235.04 85.63 82.78 191.37 82.78 183.02 71.16 178.48 70.46 165.35 221.05 64.71"/>
+  </g>
+  <g id="Laag_4" data-name="Laag 4">
+    <polygon class="cls-9" points="235.04 85.63 247.78 105.46 97.58 209 84.21 199.75 82.78 191.37 235.04 85.63"/>
+  </g>
+  <g id="Laag_7" data-name="Laag 7">
+    <path class="cls-5" d="M235.04,17.38q10.83-7.57,21.66-15.14c.85-.47,2.17-1.06,3.83-1.2,2.22-.2,4.65.41,7.58,2.41,10.25,6.97,21.72,25.33,21.72,25.33.54.87,5.52,8.9,9.99,19.3,1.38,3.21,2.84,6.93,2.93,11.89.06,3.33-.51,6.08-1.03,7.93q-11.68,8.06-23.35,16.11L235.04,17.38Z"/>
+  </g>
+  <g id="Laag_8" data-name="Laag 8">
+    <polygon class="cls-8" points="55.6 140.99 23.56 193.44 39.58 220.59 97.58 209 84.21 199.75 82.78 191.37 82.78 183.02 71.16 178.48 70.46 165.35 55.6 160.26 55.6 140.99"/>
+    <polygon class="cls-2" points="23.56 193.44 2.06 227.76 39.58 220.59 23.56 193.44"/>
+  </g>
+</svg>

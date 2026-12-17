@@ -880,3 +880,5 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <li> hierarchie </li>
 <p> 3. Hoeveel gekkigheid moet er in je werk zitten? </p>
 <li> Er kan best beel gekkigheid in je ontwerp zolang het leesbaar en begrijpbaar is tenzij dat juist je doel is om er meer betekenis in te geven of past bij de content. </p>
+
+<h3> Digitale garden </h3>

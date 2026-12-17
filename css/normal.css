@@ -576,7 +576,6 @@ main p:hover {
   padding: 3em;
   width: 80%;
   max-width: 30em;
-  display: grid;
 }
 
 #Activiteiten::backdrop {
@@ -585,6 +584,7 @@ main p:hover {
 }
 
 #Activiteiten button {
+  display: grid;
   grid-column: 1 / -1;
   justify-self: center;
   font-size: 1.2em;
@@ -604,6 +604,9 @@ main p:hover {
 
 #Activiteiten img {
   margin: 1em;
+  cursor:
+    url("../images/potlood3.png") 0 23,
+    pointer;
 }
 
 .ster p {
