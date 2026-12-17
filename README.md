@@ -853,4 +853,30 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <img src="readme-images/versie1.png" alt="vormgeving tekst van liedje" width="300">
 <p> digitaal begin gemaakt aan een van mijn schetsen. Ik vond de layout heirvan heel interessant en hoe ik het leesbaar kan maken. Van chatgpt heb ik dat ik   writing-mode: vertical-rl;
-  text-orientation: upright; kan gebruiken deze layout van de zinnen te krijgen. </p>
+  text-orientation: upright; kan gebruiken deze layout van de zinnen te krijgen.  </p>
+ <p> In het practicum was uitgelegd hoe je het font kunt veranderen met wakamaifondue </p>
+
+<h2> Woensdag 16/12/2026 </h2>
+<img src="readme-images/typo1.png" alt="schets tekst van liedje" width="300">
+<p> Ik heb nog een extra schets gemaakt waarbij ik een paar dingen uit andere schetsen heb gecombineerd. En na het opnieuw luisteren van het lied vond ik het piano gedeelte belangrijk om ook toe te voegen dus had ik het idee dat vorm te geven met puntjes.</p>
+
+<img src="readme-images/typo.png" alt="vormgeving tekst van liedje" width="300">
+<p> Om de schets te kunnen realiseren zou ik grid moeten gebruiken. Ik ben in illustrator de schets gaan na maken om zo een idee te krijgen hoe ik grid kan gebruiken. </p>
+
+<img src="readme-images/codeletter1.png" alt="css code tekst van liedje" width="300">
+<p> ik had voor het bovenste gedeelte 4 columns gemaakt en de rest van de tekst nu ook in html op gedeelte zodat ik die op de goede plek kan gaan zetten maar wel met meer columns en rijen. </p>
+
+<img src="readme-images/codeletter.png" alt="css code tekst van liedje" width="300">
+<p> Ik heb aan chatgpt gevraagd wat een betere hoeveelheid columns zou kunnen zijn en heb met die informatie 12 colums en 22 rijen gebruikt en later uitgebreid naar 25 rijen omdat het niet paste. </p>
+
+<p> Ik heb de tekst ongeveer op de goede plek gezet maar het lukte mij niet om bij de verticale zinnen het laaste woord op de goede plek te krijgen en snapte ook niet hoe chatgpt daar een oplossing voor had. </p>
+
+<h3> Checkout </h3> 
+<p> 1. Waarom is het goed om een grid in je ontwerp toe te passen? Noem een reden voor de ontwerper en een voor de bezoeker. </p>
+<li> Het geeft het ontwerp structuur en je kan daarmee elementen beter uitlijnen. Voor de bezoeker geeft het overzicht en kan het beter te begrijpen zijn.</li>
+<p> 2. Noem drie manieren om chaos in je ontwerp te voorkomen. </p> 
+<li> genoeg witruimte </li>
+<li> consistentie in desgin </li>
+<li> hierarchie </li>
+<p> 3. Hoeveel gekkigheid moet er in je werk zitten? </p>
+<li> Er kan best beel gekkigheid in je ontwerp zolang het leesbaar en begrijpbaar is tenzij dat juist je doel is om er meer betekenis in te geven of past bij de content. </p>
