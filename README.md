@@ -852,4 +852,5 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <h2> Dinsdag: Practicum typografie (15/12/2026) </h2>
 
 <img src="readme-images/versie1.png" alt="vormgeving tekst van liedje" width="300">
-<p> Begin gemaakt aan een van mijn schetsen. Ik vond de layout heirvan heel interessant en hoe ik het leesbaar kan maken. </p>s
+<p> digitaal begin gemaakt aan een van mijn schetsen. Ik vond de layout heirvan heel interessant en hoe ik het leesbaar kan maken. Van chatgpt heb ik dat ik   writing-mode: vertical-rl;
+  text-orientation: upright; kan gebruiken deze layout van de zinnen te krijgen. </p>
