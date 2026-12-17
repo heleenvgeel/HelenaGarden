@@ -882,3 +882,10 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 <li> Er kan best beel gekkigheid in je ontwerp zolang het leesbaar en begrijpbaar is tenzij dat juist je doel is om er meer betekenis in te geven of past bij de content. </p>
 
 <h3> Digitale garden </h3>
+<img src="readme-images/activiteiten.png" alt="css code to do list" width="300">
+<p> Voor de activiteiten popup had ik het idee om een to do lijst te maken met het idee dat dit dingen zijn die ik moet gedaan hebben tijdens kerstmaand. Daarvoor heb ik weer in illustator een kladblok gemaakt waar ik dan nog tekst in ga voegen. </p>
+
+<p> Ook heb ik een potlood gemaakt in illustrator want ik wou proberen om daar een cursor van te maken voor de hover in de popup maar dat is nog niet gelukt. Ik denk omdat de svg of png te groot is nog </p>
+
+<img src="readme-images/lastchristmas.png" alt="css code to do list" width="300"> 
+<p> Verder heb ik geprobeerd een echte audio toe te voegen in de muziek pop-up. Het is soort van gelukt en het speelt de audio ook echt af maar ik wil eigenlijk dat je op de titel klikt en dus zonder de muziekbalk, maar volgensmij heb je daar javascript voor nodig... </p>
