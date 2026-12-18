@@ -889,3 +889,8 @@ Of heb je wellicht al manieren gevonden om vanuit een solide basis - die voor ie
 
 <img src="readme-images/lastchristmas.png" alt="css code to do list" width="300"> 
 <p> Verder heb ik geprobeerd een echte audio toe te voegen in de muziek pop-up. Het is soort van gelukt en het speelt de audio ook echt af maar ik wil eigenlijk dat je op de titel klikt en dus zonder de muziekbalk, maar volgensmij heb je daar javascript voor nodig... </p>
+
+<h2> practicum: variabele fonts </h2>
+
+<h2> Vrijdag 18/12/2026 </h2>
+<img src="readme-images/kerstkaart.png" alt="svg code kerstkaart" width="300">
